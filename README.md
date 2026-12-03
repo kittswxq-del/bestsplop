@@ -1,8 +1,9 @@
 (function () {
+  if (location.hostname !== 'sploop.io' && !location.hostname.endsWith('.sploop.io')) return;
   if (document.documentElement.hasAttribute('data-stretch-43')) return;
   document.documentElement.setAttribute('data-stretch-43', '1');
 
-  const VERSION = '1.1.0';
+  const VERSION = '1.2.0';
 
   const base = document.createElement('style');
   base.textContent = 'html,body{margin:0!important;padding:0!important;overflow:hidden!important;background:#000!important;touch-action:none!important;user-select:none!important;-webkit-user-select:none!important;-webkit-tap-highlight-color:transparent!important}';
